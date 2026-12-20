@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4ead8">
+  <meta name="description" content="Путеводитель по туристическим местам Каракола — природа, архитектура, культура и гастрономия города.">
+  <title>Каракол — путеводитель по городу · 2027</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23BF130F'/%3E%3Cpath d='M8 40 32 12 56 40Q57 50 47 51H17Q7 50 8 40Z' fill='none' stroke='%23EAA414' stroke-width='4' stroke-linejoin='round'/%3E%3Cpath d='M13 40 51 40M19 31 45 31M32 12V31M19 31 13 40M45 31 51 40M22 31 32 45 42 31' fill='none' stroke='%23EAA414' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+  <div class="page-shell" id="top">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Каракол — на главную">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="assets/yurt-gold.png" alt="">
+        </span>
+        <span class="brand-copy">
+          <span class="brand-name">КАРАКОЛ</span>
+          <span class="brand-caption">ПУТЕВОДИТЕЛЬ ПО ГОРОДУ</span>
+        </span>
+      </a>
+
+      <div class="topbar-center" aria-hidden="true"><span></span> ЫСЫК-КӨЛ ОБЛУСУ <span></span></div>
+
+      <div class="topbar-actions">
+        <span class="edition-label"><span class="edition-dot"></span> ГИД · 2027</span>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Включить тёмную тему" title="Сменить тему">
+          <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+          <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.2A8.6 8.6 0 0 1 8.8 3.8 8.8 8.8 0 1 0 20.2 15.2Z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-frame hero-frame-top" aria-hidden="true"></div>
+        <div class="hero-frame hero-frame-bottom" aria-hidden="true"></div>
+        <div class="hero-corner hero-corner-tl" aria-hidden="true"></div>
+        <div class="hero-corner hero-corner-tr" aria-hidden="true"></div>
+        <div class="hero-corner hero-corner-bl" aria-hidden="true"></div>
+        <div class="hero-corner hero-corner-br" aria-hidden="true"></div>
+
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true">✦</span> ИССЫК-КУЛЬ · КЫРГЫЗСТАН</p>
+          <p class="hero-kyrgyz">КӨҢҮЛГӨ ЖАКЫН, ЖҮРӨККӨ СҮЙКҮМДҮҮ</p>
+          <h1 id="hero-title">Откройте<br><span>Каракол</span></h1>
+          <p class="hero-description">Город у подножия Тянь-Шаня, где переплетаются горные пейзажи, история и традиции.</p>
+          <a class="hero-link" href="#places"><span>Исследовать места</span><b aria-hidden="true">↘</b></a>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-sun"></div>
+          <div class="sun-rosette"></div>
+          <div class="hero-yurt-emblem">
+            <img src="assets/yurt-gold.png" alt="">
+          </div>
+          <svg class="mountain-art" viewBox="0 0 760 520" fill="none" preserveAspectRatio="xMidYMid meet">
+            <path d="m-30 440 160-190 92 96 153-215 155 194 91-111 169 206v112H-30V440Z" fill="#a22a20"/>
+            <path d="m375 131 43 111-48-31-41 40 46-120Z" fill="#fff0d5"/>
+            <path d="m212 348 52-78 43 50-37-11-25 30-33 9Z" fill="#eaa414"/>
+            <path d="m-20 446 155-122 108 104 137-132 122 119 93-79 170 115v77H-20v-82Z" fill="#4d0d10"/>
+            <path d="m-20 458 155-122 108 104 137-132 122 119 93-79 170 115" stroke="#eaa414" stroke-width="4" opacity=".95"/>
+            <path d="M-18 477c120-39 174-27 273 17 97 43 163 29 254-8 87-35 155-38 272-3" stroke="#fff0d5" stroke-width="2" opacity=".7"/>
+            <path d="M-18 494c120-39 174-27 273 17 97 43 163 29 254-8 87-35 155-38 272-3" stroke="#d64a32" stroke-width="2" opacity=".7"/>
+            <path d="M523 305c37-26 78-26 115 0m-97 15c26-17 55-17 81 0" stroke="#f7d779" stroke-width="3" stroke-linecap="round"/>
+            <path d="m570 365 25-25 25 25-25 25-25-25Zm9 0 16-16 16 16-16 16-16-16Z" stroke="#f7d779" stroke-width="1.6" opacity=".8"/>
+          </svg>
+          <div class="hero-medallion"><span>К</span><small>КАРАКОЛ</small></div>
+          <div class="hero-art-note">42°29′ N<br>78°23′ E</div>
+          <div class="hero-ribbon">ТЯНЬ-ШАНЬ <i>✦</i> ИССЫК-КУЛЬ</div>
+        </div>
+        <div class="hero-bottomline"><span>МУРАС · ТАБИЯТ · ТАРЫХ</span><span>КАРАКОЛ · 2027</span></div>
+      </section>
+
+      <section class="heritage-strip" aria-label="О Караколе">
+        <div class="heritage-item"><span class="heritage-icon">✥</span><span>ЖИВАЯ КУЛЬТУРА</span></div>
+        <span class="heritage-divider" aria-hidden="true"></span>
+        <div class="heritage-item"><span class="heritage-icon">⌁</span><span>ГОРНЫЙ КРАЙ</span></div>
+        <span class="heritage-divider" aria-hidden="true"></span>
+        <div class="heritage-item"><span class="heritage-icon">✧</span><span>ИСТОРИЯ И ТРАДИЦИИ</span></div>
+      </section>
+
+      <section class="places-section" id="places" aria-labelledby="places-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker"><span>✦</span> ВАШ МАРШРУТ НАЧИНАЕТСЯ ЗДЕСЬ</p>
+            <h2 id="places-title">Места, которые<br class="mobile-break"> хочется открыть</h2>
+          </div>
+          <p class="section-description">Выбирайте направление —<br>и знакомьтесь с городом ближе.</p>
+        </div>
+
+        <div class="discovery-bar">
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+            <label class="sr-only" for="place-search">Поиск туристических мест</label>
+            <input id="place-search" type="search" placeholder="Найти место, категорию или впечатление…" autocomplete="off" aria-label="Поиск туристических мест" aria-controls="places-container">
+            <button class="search-clear" id="search-clear" type="button" aria-label="Очистить поиск" title="Очистить поиск" hidden>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+            </button>
+          </div>
+          <p class="results-count" id="results-count" role="status" aria-live="polite">Загружаем места…</p>
+        </div>
+
+        <nav class="filters" id="filters-container" aria-label="Фильтр по категориям">
+          <span class="filter-skeleton"></span><span class="filter-skeleton"></span><span class="filter-skeleton"></span>
+        </nav>
+
+        <div id="places-container" class="places-grid" aria-live="polite" aria-busy="true">
+          <div class="state-panel loading-state"><span class="loader-mark"></span><span>Собираем для вас интересные места…</span></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-ornament" aria-hidden="true"></div>
+      <div class="footer-content">
+        <a class="footer-brand" href="#top">КАРАКОЛ<span> · КЫРГЫЗСТАН</span></a>
+        <p>Открывайте новое. Берегите прекрасное.</p>
+        <span class="footer-year">© 2027</span>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
